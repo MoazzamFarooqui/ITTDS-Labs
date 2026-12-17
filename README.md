@@ -1,10 +1,10 @@
 # NED 5th Semester – Introduction to Tools and Techniques for Data Science (Labs)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NEDUET-5th%20Semester-1B2A49?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Language-Python-333333?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Notebooks-Jupyter-111111?style=for-the-badge&logo=jupyter&logoColor=white">
-  <img src="https://img.shields.io/badge/Status-Completed-14532D?style=for-the-badge">
+  <img src="https://img.shields.io/badge/NEDUET-5th%20Semester-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Notebooks-Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge">
 </p>
 
 ---
